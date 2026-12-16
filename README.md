@@ -25,8 +25,7 @@ The goal of this project was to move beyond revenue reporting and identify the d
 - Return dates were not available, limiting temporal return analysis.
 ## Data Optimization
 - A star schema was implemented to reduce redundancy and improve analytical performance.
-
-The optimized model reduced data redundancy by approximately 31%.
+- The optimized model reduced data redundancy by approximately 31%.
 
 [Insert Data Optimization Screenshot]
 
@@ -86,28 +85,28 @@ January 2024 losses were largely attributable to low-margin product concentratio
 - Track category and subcategory mix in addition to revenue volume.
 
 ## Technical Skills Demonstrated
-Power BI
-Dashboard Design
-Data Modeling
-Star Schema Development
-DAX
-KPI Design
-Data Analysis
-Data Profiling
-Root Cause Analysis
-Profitability Analysis
-Business Performance Measurement
-Data Transformation
-Power Query
-Data Cleansing
-Relationship Management
-Dimensional Modeling
-Tools Used
-Power BI Desktop
-Power Query
-DAX
-Excel
-GitHub
+- Power BI
+- Dashboard Design
+- Data Modeling
+- Star Schema Development
+- DAX
+- KPI Design
+- Data Analysis
+- Data Profiling
+- Root Cause Analysis
+- Profitability Analysis
+- Business Performance Measurement
+- Data Transformation
+- Power Query
+- Data Cleansing
+- Relationship Management
+- Dimensional Modeling
+- Tools Used
+- Power BI Desktop
+- Power Query
+- DAX
+- Excel
+- GitHub
 
 
 
