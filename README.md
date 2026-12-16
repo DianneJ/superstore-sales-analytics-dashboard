@@ -118,5 +118,7 @@ January 2024 losses were largely attributable to low-margin product concentratio
 - Excel
 - GitHub
 
-
+## Project Files
+The Power BI report file is available in the /pbix folder of this repository.
+- Superstore Retail Sales Analytics.pbix
 
