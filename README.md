@@ -1,8 +1,1 @@
-Superstore Sales Analytics Dashboard
-Project Overview
-This project analyzes retail sales performance using the Superstore dataset and a multi-page Power BI dashboard.
-
-The objective was to identify the factors that drive profitability across products, customer segments, and geographic regions while providing executives with actionable recommendations.
-
-Executive Dashboard
-Executive Dashboard
+<img width="4032" height="1126" alt="image" src="https://github.com/user-attachments/assets/5e4469c2-2b0a-4837-a479-78224b029baf" />
