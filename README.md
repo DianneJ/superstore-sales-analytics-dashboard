@@ -48,16 +48,19 @@ Initial Data Model
 
 
 ### Category Analysis
-[Insert Category Analysis Screenshot]
+
+<img width="1448" height="810" alt="Category Analysis" src="https://github.com/user-attachments/assets/5632719d-e654-4c17-b192-b6c3d541a76f" />
+
 
 ### Segment Analysis
-[Insert Segment Analysis Screenshot]
+<img width="1456" height="803" alt="Segment Analysis" src="https://github.com/user-attachments/assets/a2ef6d17-24f6-46d1-8f14-85caa0954ec2" />
 
 ### Regional Analysis
-[Insert Regional Analysis Screenshot]
+<img width="1451" height="809" alt="Regional Analysis" src="https://github.com/user-attachments/assets/9a4c3d89-c2a1-4fec-94d9-9bfcd1f7002d" />
+
 
 ### Key Findings & Recommendations
-[Insert Findings & Recommendations Screenshot]
+<img width="1449" height="717" alt="Key Findings   Recommendations" src="https://github.com/user-attachments/assets/b83ecef1-554c-483a-978a-bf7dd730e7c7" />
 
 ## Key Findings
 ### Product Performance
