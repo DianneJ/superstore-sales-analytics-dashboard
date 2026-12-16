@@ -27,18 +27,25 @@ The goal of this project was to move beyond revenue reporting and identify the d
 - A star schema was implemented to reduce redundancy and improve analytical performance.
 - The optimized model reduced data redundancy by approximately 31%.
 
-[Insert Data Optimization Screenshot]
+
+<img width="969" height="311" alt="Raw vs Optimized Data" src="https://github.com/user-attachments/assets/48408730-3101-4821-a101-3839c7c6b0e4" />
+
 
 ## Data Modeling
 Initial Data Model
-[Insert Initial Model Screenshot]
+
+<img width="1280" height="720" alt="Initial-Model" src="https://github.com/user-attachments/assets/2bcb1080-c04e-4d5b-9756-4b4cada1928e" />
 
 ## Optimized Star Schema
-[Insert Star Schema Screenshot]
+
+<img width="810" height="673" alt="Star-Schema" src="https://github.com/user-attachments/assets/24a39758-2a98-482f-92e0-d84ec4cbe42a" />
+
 
 ## Dashboard Pages
 ### Executive Dashboard
-[Insert Executive Dashboard Screenshot]
+
+<img width="1449" height="803" alt="Executive Summary" src="https://github.com/user-attachments/assets/220da32f-f824-4f75-a60e-101efb916b40" />
+
 
 ### Category Analysis
 [Insert Category Analysis Screenshot]
