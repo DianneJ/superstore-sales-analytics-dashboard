@@ -1,4 +1,113 @@
-<img width="4032" height="1126" alt="image" src="https://github.com/user-attachments/assets/Executive Dashboard" />
 Superstore Sales Analytics Dashboard
+Project Overview
+This project analyzes retail sales performance using the Superstore dataset and a multi-page Power BI dashboard.
+
+The objective was to identify the drivers of profitability across products, customer segments, and geographic regions while providing executives with actionable recommendations.
+
+Business Problem
+A retail organization has generated strong sales volume but inconsistent profitability across products, customer segments, and geographic markets.
+
+Leadership wants to understand:
+
+Which products generate the strongest returns?
+Which products consistently lose money?
+Which customer segments create the most value?
+Which regions outperform or underperform?
+What factors have the greatest impact on profitability?
+The goal of this project was to move beyond revenue reporting and identify the drivers of profitable growth.
+
+Data Profiling & Assessment
+Key Findings
+No negative sales transactions were identified.
+Product IDs were not unique and required validation before modeling.
+Postal codes were not unique and could not serve as geographic keys.
+Returns were stored at the order level while most analysis occurred at the line-item level.
+Return dates were not available, limiting temporal return analysis.
+Data Optimization
+A star schema was implemented to reduce redundancy and improve analytical performance.
+
+The optimized model reduced data redundancy by approximately 31%.
+
+[Insert Data Optimization Screenshot]
+
+Data Modeling
+Initial Data Model
+[Insert Initial Model Screenshot]
+
+Optimized Star Schema
+[Insert Star Schema Screenshot]
+
+Dashboard Pages
 Executive Dashboard
-Executive Dashboard
+[Insert Executive Dashboard Screenshot]
+
+Category Analysis
+[Insert Category Analysis Screenshot]
+
+Segment Analysis
+[Insert Segment Analysis Screenshot]
+
+Regional Analysis
+[Insert Regional Analysis Screenshot]
+
+Key Findings & Recommendations
+[Insert Findings & Recommendations Screenshot]
+
+Key Findings
+Product Performance
+Technology generated the strongest profitability, maintaining margins above 17%.
+Tables and Bookcases consistently produced negative margins.
+Technology consistently outperformed Furniture across customer segments and regions.
+Customer Segments
+Home Office generated a disproportionately large share of profit relative to sales.
+Product mix emerged as a stronger profitability driver than discounting alone.
+Regional Performance
+West generated 37.9% of total profit from 32% of total sales.
+Central generated only 13.6% of total profit despite contributing 22% of sales.
+Negative Furniture margins contributed significantly to Central's underperformance.
+Profitability Drivers
+Product mix explained profitability better than discounting alone.
+January 2024 losses were largely attributable to low-margin product concentration.
+Recommendations
+Review Furniture Strategy
+Investigate pricing and discount policies for:
+
+Tables
+Bookcases
+Expand High-Margin Offerings
+Continue emphasizing:
+
+Technology
+Office Supplies
+Improve Central Region Profitability
+Investigate the causes of negative Furniture margins and regional pricing differences.
+
+Monitor Product Mix
+Track category and subcategory mix in addition to revenue volume.
+
+Technical Skills Demonstrated
+Power BI
+Dashboard Design
+Data Modeling
+Star Schema Development
+DAX
+KPI Design
+Data Analysis
+Data Profiling
+Root Cause Analysis
+Profitability Analysis
+Business Performance Measurement
+Data Transformation
+Power Query
+Data Cleansing
+Relationship Management
+Dimensional Modeling
+Tools Used
+Power BI Desktop
+Power Query
+DAX
+Excel
+GitHub
+
+
+
